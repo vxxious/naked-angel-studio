@@ -91,7 +91,7 @@ export function CampaignHero() {
             <span className="block text-[clamp(2.125rem,7.25vw,6rem)] leading-[0.95] tracking-[-0.032em]">
               {headlineLead}
             </span>{" "}
-            <span className="mt-1.5 block font-studio-script text-[clamp(1.875rem,5.6vw,5.25rem)] leading-none text-studio-gold md:ml-[0.25em]">
+            <span className="mt-1.5 block text-balance font-studio-script text-[clamp(1.875rem,5.6vw,5.25rem)] leading-none text-studio-gold md:ml-[0.25em]">
               {headlineFinish}
             </span>
           </h1>

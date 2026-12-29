@@ -40,9 +40,9 @@ export const products: Product[] = [
     alt: blancheBack,
     category: "Dresses",
     description:
-      "A fitted babydoll mini in semi-sheer white chiffon, with black Chantilly lace, a styling scarf and a ribbon lace-up back.",
+      "A white chiffon babydoll mini that nips in at the waist and falls into a soft A-line skirt. Black Chantilly lace frames the waist on both sides.",
     details:
-      "A nude lining sits beneath the white chiffon. Black lace at the waist and a thin ribbon closure define the corsetry.",
+      "The chiffon is semi-sheer. Style the scarf beneath the bust as you like. A thin black ribbon laces across the open back.",
     gallery: [
       {
         src: blancheFront,
@@ -67,8 +67,8 @@ export const products: Product[] = [
     alt: dinnerBack,
     category: "Dresses",
     description:
-      "A close-fitting mini with a sheer tie-front layer, a sweetheart neckline, softly ruffled cap sleeves and ribbon detailing.",
-    details: "A duchess-fabric slip sits beneath the tie-front mesh layer.",
+      "A close-fitting mini with a deep sweetheart neckline, layered cap sleeves and ribbon detailing. The sheer tie-front mesh falls to the upper thigh.",
+    details: "A duchess-fabric slip is layered under the sheer mesh top.",
     gallery: [
       {
         src: dinnerFront,
@@ -98,7 +98,7 @@ export const products: Product[] = [
     description:
       "A fitted ivory mini in floral stretch lace, finished with scattered pear-shaped crystals and larger teardrops at the hem.",
     details:
-      "A warm-toned lining sits beneath the floral lace. Crystals are concentrated around the lower skirt and hemline.",
+      "A warm-toned lining sits beneath the floral lace. Pear-shaped crystals dot the lower skirt, with larger teardrops hanging from the hem.",
     gallery: [
       { src: petiteFront, alt: "Front view of Petite Lumière in ivory lace" },
       {
@@ -123,9 +123,9 @@ export const products: Product[] = [
     alt: rosesDetail,
     category: "Dresses",
     description:
-      "A vintage-inspired corset mini in lightweight rose-pink chiffon, with a fitted bodice, pleats beginning at the hips and black lace at the waist.",
+      "A vintage-inspired corset mini with a fitted, structured bodice and soft pleats that begin at the hips.",
     details:
-      "The semi-sheer chiffon falls into pleats beneath the structured corset bodice.",
+      "The chiffon is lightweight and semi-sheer in rose pink, with a black lace band at the waist.",
     gallery: [
       {
         src: rosesFront,

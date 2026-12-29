@@ -416,6 +416,10 @@
 }
 
 @media (width < 48rem) {
+  .studio-campaign {
+    min-height: max(31rem, calc(100svh - 6.75rem));
+  }
+
   body:has([data-purchase-bar]) {
     padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
   }

@@ -21,12 +21,12 @@ export const Route = createFileRoute("/contact")({
     search["order"] === true ? { order: true } : {},
   head: () => ({
     meta: [
-      { title: "Contact — Naked Angels" },
+      { title: "Contact — Naked Angel Studio" },
       {
         name: "description",
         content: "Contact Naked Angel Studio in Abuja for orders and sizing.",
       },
-      { property: "og:title", content: "Contact — Naked Angels" },
+      { property: "og:title", content: "Contact — Naked Angel Studio" },
       {
         property: "og:description",
         content: "Contact Naked Angel Studio in Abuja.",
@@ -69,8 +69,8 @@ function Contact() {
         </h1>
         <p className="mt-5 text-base leading-relaxed text-muted-foreground">
           {requestingOrder
-            ? "Select Email to open a draft with the pieces in your bag. Add your preferred sizes and delivery city before sending."
-            : "For sizing, orders, or other inquiries, get in touch with the studio."}
+            ? "Select Email to open an order draft. Add your preferred sizes and delivery city, and we’ll confirm availability, shipping and payment details."
+            : "For sizing, orders, or delivery questions, get in touch with our studio in Abuja, Nigeria. If you’ve already ordered, include your order number."}
         </p>
         <ul
           aria-label="Contact channels"
@@ -93,7 +93,7 @@ function Contact() {
           <li>
             <a href={emailHref} className={rowClass}>
               <Mail size={18} aria-hidden />
-              Email
+              {requestingOrder ? "Email your order request" : "Email"}
               <ArrowUpRight size={16} aria-hidden />
             </a>
           </li>

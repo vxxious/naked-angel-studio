@@ -28,76 +28,78 @@ export function Navbar() {
   }, [isHome]);
 
   return (
-    <header
-      data-campaign-header={overCampaign ? "" : undefined}
-      className={`sticky top-0 z-30 border-b transition-colors duration-200 ${overCampaign ? "border-transparent bg-transparent text-primary-foreground" : "border-border bg-background text-foreground"}`}
-    >
+    <>
       <p className="flex min-h-9 items-center justify-center bg-secondary px-4 py-2 text-center text-xs text-foreground">
         For women who make romance their own.
       </p>
 
-      <nav
-        aria-label="Main navigation"
-        className="editorial-wrap grid min-h-[var(--studio-nav-height)] grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center"
+      <header
+        data-campaign-header={overCampaign ? "" : undefined}
+        className={`sticky top-0 z-30 border-b transition-colors duration-200 ${overCampaign ? "border-transparent bg-transparent text-primary-foreground" : "border-border bg-background text-foreground"}`}
       >
-        <MobileNavigation />
-
-        <ul className="hidden items-center gap-7 lg:flex">
-          {links.map(({ to, label }) => (
-            <li key={to}>
-              <Link
-                to={to}
-                className="inline-flex min-h-11 items-center text-xs underline-offset-4 hover:underline"
-                activeProps={{ className: "underline" }}
-              >
-                {label}
-              </Link>
-            </li>
-          ))}
-        </ul>
-
-        <Link
-          to="/"
-          className="flex min-h-11 items-center gap-2 justify-self-center whitespace-nowrap"
+        <nav
+          aria-label="Main navigation"
+          className="editorial-wrap grid min-h-[var(--studio-nav-height)] grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center"
         >
-          <img
-            src={studioMark}
-            alt=""
-            width={36}
-            height={36}
-            className="size-8 object-contain sm:size-9"
-          />
-          <span className="text-[0.625rem] font-semibold tracking-[0.14em] uppercase sm:text-xs">
-            Naked Angel Studio
-          </span>
-        </Link>
+          <MobileNavigation />
 
-        <div className="flex items-center justify-self-end">
+          <ul className="hidden items-center gap-7 lg:flex">
+            {links.map(({ to, label }) => (
+              <li key={to}>
+                <Link
+                  to={to}
+                  className="inline-flex min-h-11 items-center text-sm underline-offset-4 hover:underline"
+                  activeProps={{ className: "underline" }}
+                >
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+
           <Link
-            to="/search"
-            aria-label="Search"
-            className="hidden size-11 items-center justify-center sm:flex"
+            to="/"
+            className="flex min-h-11 items-center gap-2 justify-self-center whitespace-nowrap"
           >
-            <Search size={17} strokeWidth={1.35} aria-hidden />
+            <img
+              src={studioMark}
+              alt=""
+              width={36}
+              height={36}
+              className="size-8 object-contain sm:size-9"
+            />
+            <span className="text-[0.625rem] font-semibold tracking-[0.14em] uppercase sm:text-xs">
+              Naked Angel Studio
+            </span>
           </Link>
-          <Link
-            to="/account"
-            aria-label="Account"
-            className="hidden size-11 items-center justify-center lg:flex"
-          >
-            <User size={17} strokeWidth={1.35} aria-hidden />
-          </Link>
-          <button
-            type="button"
-            onClick={() => setOpen(true)}
-            className="inline-flex min-h-11 min-w-11 items-center justify-end gap-1 px-0.5 text-xs tabular-nums sm:ml-2"
-            aria-label={`Open bag, ${count} items`}
-          >
-            <ShoppingBag size={19} strokeWidth={1.35} aria-hidden />
-            <span aria-hidden>{count}</span>
-          </button>
-        </div>
-      </nav>
-    </header>
+
+          <div className="flex items-center justify-self-end">
+            <Link
+              to="/search"
+              aria-label="Search"
+              className="hidden size-11 items-center justify-center sm:flex"
+            >
+              <Search size={17} strokeWidth={1.35} aria-hidden />
+            </Link>
+            <Link
+              to="/account"
+              aria-label="Account"
+              className="hidden size-11 items-center justify-center lg:flex"
+            >
+              <User size={17} strokeWidth={1.35} aria-hidden />
+            </Link>
+            <button
+              type="button"
+              onClick={() => setOpen(true)}
+              className="inline-flex min-h-11 min-w-11 items-center justify-end gap-1 px-0.5 text-xs tabular-nums sm:ml-2"
+              aria-label={`Open bag, ${count} items`}
+            >
+              <ShoppingBag size={19} strokeWidth={1.35} aria-hidden />
+              <span aria-hidden>{count}</span>
+            </button>
+          </div>
+        </nav>
+      </header>
+    </>
   );
 }

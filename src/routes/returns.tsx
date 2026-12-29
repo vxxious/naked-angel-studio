@@ -26,14 +26,36 @@ function Returns() {
         <h1 className="font-editorial text-6xl leading-none md:text-7xl">
           Returns
         </h1>
-        <div className="mt-6 space-y-5 leading-relaxed text-muted-foreground">
+        <div className="mt-6 space-y-6 leading-relaxed text-muted-foreground">
+          <section>
+            <h2 className="font-medium text-foreground">Cancelling an order</h2>
+            <p className="mt-2">
+              Request cancellation within 24 hours of purchase. Ready-to-ship
+              orders can only be cancelled before courier handover. Pre-orders,
+              made-to-order and made-to-measure orders can only be cancelled
+              before cutting or production starts.
+            </p>
+          </section>
+          <section>
+            <h2 className="font-medium text-foreground">Custom orders</h2>
+            <p className="mt-2">
+              Made-to-measure pieces are final sale for changes of mind. Contact
+              us if there is a problem with your piece.
+            </p>
+          </section>
+          <section>
+            <h2 className="font-medium text-foreground">
+              Lost or damaged parcels
+            </h2>
+            <p className="mt-2">
+              If a parcel arrives visibly damaged, photograph the packaging and
+              the item and contact us within 24 hours. If tracking stops or a
+              parcel is marked lost, get in touch so we can raise it with the
+              courier.
+            </p>
+          </section>
           <p>
-            Made-to-measure orders are final sale. Cancellation eligibility
-            depends on the order type and whether production or dispatch has
-            begun.
-          </p>
-          <p>
-            For questions about a return or exchange,{" "}
+            For a return, exchange or delivery issue,{" "}
             <Link
               to="/contact"
               className="font-medium text-foreground underline underline-offset-4"
@@ -47,7 +69,7 @@ function Returns() {
             >
               published order policy
             </a>
-            {" for cancellation and delivery terms."}
+            {" for further delivery and cancellation terms."}
           </p>
         </div>
       </div>

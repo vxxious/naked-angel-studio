@@ -23,7 +23,7 @@ export const clothingItems: Collection = {
   name: "Clothing Items",
   season: "",
   description:
-    "Explore the studio’s dresses, from soft chiffon and Chantilly lace to corset details and crystal trim.",
+    "Explore the studio’s full dress collection, from Blanche’s white chiffon to the crystal-trimmed Petite Lumière.",
   statement: "Corsetry, soft chiffon and crystal-trimmed lace.",
   hero: editorialImages.hero.src,
   heroAlt: editorialImages.hero.alt,

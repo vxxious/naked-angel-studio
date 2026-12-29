@@ -71,13 +71,13 @@ function ProductDetail({ product }: { product: Product }) {
           <div
             className={`grid items-end gap-2 ${companion ? "md:grid-cols-[minmax(0,1fr)_minmax(0,0.75fr)]" : ""}`}
           >
-            <div className="aspect-[1.16] overflow-hidden bg-secondary md:aspect-[0.77]">
+            <div className="aspect-[4/5] overflow-hidden bg-secondary md:aspect-[0.77]">
               {featured && (
                 <img
                   src={featured.src}
                   alt={featured.alt}
                   fetchPriority="high"
-                  className="size-full object-cover object-[50%_27%]"
+                  className="size-full object-contain md:object-cover md:object-[50%_27%]"
                 />
               )}
             </div>
