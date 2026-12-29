@@ -1,0 +1,8 @@
+- [ ] Replace placeholder catalog with verified Naked Angels products, prices, descriptions, sizes, and approved imagery
+- [x] Add real collection landing pages with editorial sections and product grids
+- [ ] Finish product detail pages around the verified catalog
+- [x] Add GSAP motion and focus trap/restoration to the cart drawer
+- [ ] Connect checkout to a real payment gateway and verify the purchase handoff
+- [ ] Validate routes, interactions, accessibility, and responsive presentation
+- [ ] Build secure admin dashboard for products, collections, and prices — blocked because Cloud catalog storage migration was declined
+- [ ] Build frontend-first admin dashboard for catalog management — forms and local interactions now; secure Cloud persistence later
